@@ -1,0 +1,6 @@
+type Result struct {
+    // ... existing fields (ID, Class, etc.)
+    AdditionalProperties models.AdditionalProperties
+    // Add this to store the query vector(s)
+    QueryVectors map[string][]float32 
+}
